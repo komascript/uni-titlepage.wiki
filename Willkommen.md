@@ -7,3 +7,7 @@ Der zweite Zweck dieses Pakets besteht darin, vordefinierte Ausgaben für Titels
 Der Ursprung dieses Pakets ist das [titlepage Projekt im *KOMA-Script Documentations Project*](https://komascript.de/titlepage). Aber nach 12 Jahren und aufgrund vieler Anwender was es einfach Zeit für ein eigenständiges Projekt. Die Umbenennung in `uni-titlepage` wurde vorgenommen weil `titlepage` ein sehr generischer Name ist. Gleichzeitig beinhaltet der neue Name ein Aussage: Dieses Paket ist unversell – insbesondere kein KOMA-Script-Paket und nicht auf die Verwendung mit KOMA-Script-Klassen beschränkt. `uni-titlepage` ist nahezu kompatibel mit dem alten `titlepage`.
 
 Es ist beabsichtigt alle Informationen in diesem Wiki sowohl in Englisch als auch Deutsch bereitzustellen. Ich kann aber nicht versprechen, das immer zeitnah selbst zu schaffen. Auch hier kannst Du mithelfen.
+
+
+***
+This page is also [available in English](https://github.com/komascript/uni-titlepage/wiki/Welcome).
