@@ -25,11 +25,11 @@ Für [MacTeX](https://www.tug.org/mactex) gilt generell dasselbe wie für TeX Li
 
 ## Installation von `uni-titlepage` selbst
 
-Theoretisch gilt für die Installation von `uni-titlepage` dasselbe wie für die Installation der Voraussetzungen (siehe oben). Leider schlägt diese Methoden derzeit noch fehlt, weil die TeX-Distributionen noch kein `uni-titepage` enthalten. Solange das so ist, empfehle ich die Verwendung von [`l3build`](https://www.ctan.org/pkg/l3build). 
+Theoretisch gilt für die Installation von `uni-titlepage` dasselbe wie für die [Installation der Voraussetzungen](#installation-der-voraussetzungen). Leider schlägt diese Methoden derzeit noch fehlt, weil die TeX-Distributionen noch kein `uni-titepage` enthalten. Solange das so ist, empfehle ich die Verwendung von [`l3build`](https://www.ctan.org/pkg/l3build). 
 
 ### Installation von `l3build`
 
-Dazu muss zunächst das Paket `l3build` installiert sein. Dies geschieht auf die gleiche Weise wie die Installation von KOMA-Script (siehe oben). Natürlich ist dabei `koma-script` durch `l3build` zu ersetzen.
+Dazu muss zunächst das Paket `l3build` installiert sein. Dies geschieht auf die gleiche Weise wie die [Installation der Voraussetzungen](#installation-der-voraussetzungen). Natürlich ist dabei `koma-script` durch `l3build` zu ersetzen.
 
 ### Installation von `gh` oder `git`
 
