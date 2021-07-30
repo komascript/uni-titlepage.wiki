@@ -78,4 +78,4 @@ die Anleitung einschließlich der PDFs der Beispieldateien. Die Beispieldateien 
 
 
 ***
-This page is also [[available in English|Install]].
+This page is also [[available in English|Installation]].
