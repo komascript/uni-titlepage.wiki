@@ -21,7 +21,7 @@ sudo tlmgr install koma-script
 ```
 aus einem Terminal starten.
 
-Für [MacTeX](https://www.tug.org/mactex) gilt generell dasselbe wie für TeX Live, das es sich dabei um ein TeX Live mit speziellen Anpassungen für OSX handelt.
+Für [MacTeX](https://www.tug.org/mactex) gilt generell dasselbe wie für TeX Live, da es sich dabei um ein TeX Live mit speziellen Anpassungen für OSX handelt.
 
 ## Installation von `uni-titlepage` selbst
 
@@ -75,3 +75,7 @@ Zum Schluss erzeugt man mit
 l3build doc
 ```
 die Anleitung einschließlich der PDFs der Beispieldateien. Die Beispieldateien findet man übrigens im Unterverzeichnis `build/unpacked` (bzw. bei Windows `build\unpacked`).
+
+
+***
+This page is also [[available in English|Install]].
