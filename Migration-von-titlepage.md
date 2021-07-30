@@ -17,3 +17,6 @@ Alternativ kann man das Paket `titlepage` neu als Wrapper-Paket für `uni-titlep
 Support gibt es dafür aber nicht.
 
 In jedem Fall ist es nicht möglich das alte `titlepage` parallel zu `uni-titlepage` zu verwenden.
+
+***
+This page is also [[available in English|Migration from titlepage]].
