@@ -1,5 +1,7 @@
 [Home](https://github.com/komascript/uni-titlepage/wiki)  
-- [Welcome](https://github.com/komascript/uni-titlepage/wiki/Welcome)  
-- [Willkommen](https://github.com/komascript/uni-titlepage/wiki/Willkommen)  
-  - [Installation](https://github.com/komascript/uni-titlepage/wiki/Installieren)
-  - [Migration von `titlepage`](https://github.com/komascript/uni-titlepage/wiki/Migration)
+- [[Welcome]]
+  - [[Installation]]
+  - [[Migration from titlepage]]
+- [[Willkommen]]
+  - [[Installation|Installieren]]
+  - [[Migration von titlepage]]
