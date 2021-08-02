@@ -7,7 +7,7 @@ Alternatively, the package `titlepage` can be created as a wrapper package for `
 \ProvidesPackage{titlepage}[2021/07/29 v0.6 unsupported compatibility package]
 \RequirePackageWithOptions{uni-titlepage}
 \DefineFamilyKey[.uni-titlepage.sty]{title}{degree}{%
-  \academicgrade{##1}%
+  \academicgrade{#1}%
   \FamilyKeyStateProcessed
 }
 \newcommand*{\degree}{\academicgrade}
