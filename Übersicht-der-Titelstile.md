@@ -95,3 +95,6 @@ Es ist zu beachten, dass die Voreinstellung für `titlepagefont` alles bis auf d
 <a href="/komascript/uni-titlepage/wiki/images/titlepage-WWUM-3.png"><img src="/komascript/uni-titlepage/wiki/images/titlepage-WWUM-3.png" alt="Abbildung nicht verfügbar" align="left" hspace="10" vspace="10" width="298" border="1"></a>Der Stil `WWUM` basiert auf Vorgaben der Westfälischen Wilhelms-Universität Münster. Neben der hier gezeigten Haupttitelseite mit den Elementen `chair`, `sience`, `university`, `title`, `subject`, `degree`, `discipline`, `author`, `place` und `faculty` werden auch noch ein Schmutztitel mit `author`, `title` und aktuellem Jahr, sowie eine Titelrückseite mit `professor` und `referee` erzeugt.
 <br clear="all">
 ****
+<a href="/komascript/uni-titlepage/wiki/images/titlepage-UKoLa-1.png"><img src="/komascript/uni-titlepage/wiki/images/titlepage-UKoLa-1.png" alt="Abbildung nicht verfügbar" align="left" hspace="10" vspace="10" width="298" border="1"></a>Der Stil `UKoLa` basiert auf Vorgaben der Universität Koblenz-Landau. In der Beispielabbildung wurde das offizielle Logo durch ein rotes Rechteck ersetzt. Es existiert bisher nur eine einzelne Titelseite.
+<br clear="all">
+***
