@@ -8,7 +8,7 @@ werden. Die in den folgenden Beispielen rot dargestellten Elemente sind
 variabel und per Option oder Befehl einfach definierbar.
 
 ***
-<a href="/komascript/uni-titlepage/wiki/images/titlepage-KOMAScript-3.png"><img src="/komascript/uni-titlepage/wiki/images/titlepage-KOMAScript-3.png" alt="Abbildung nicht verfügbar" align="left" hspace="10" vspace="10" width="298" border="1"></a>Der Titel-Stil `KOMA-Script` stellt die Titelseiten der KOMA-Script-Klassen bereit. Er nutzt die Standard-Inhalts-Optionen `subject`, `title`, `subtitle`, `author`, `date` und dazu die folgenden eigenen Inhalts-Optionen:
+<a href="/komascript/uni-titlepage/wiki/images/titlepage-KOMAScript-3.png"><img src="/komascript/uni-titlepage/wiki/images/titlepage-KOMAScript-3.png" alt="Abbildung nicht verfügbar" align="left" hspace="10" vspace="10" width="298" border="1"></a>Der Titel-Stil `KOMAScript` stellt die Titelseiten der KOMA-Script-Klassen bereit. Er nutzt die Standard-Inhalts-Optionen `subject`, `title`, `subtitle`, `author`, `date` und dazu die folgenden eigenen Inhalts-Optionen:
 
 * `extratitle` — Schmutztitelseite,
 * `titlehead` — Kopf der Haupttitleseite,
