@@ -5,7 +5,7 @@ The LaTeX package does not provide the title styles itself, but loads them from 
 Note: Although the sample pages shown here are all in German, the package of course also supports English. Furthermore, all language-dependent terms and phrases are configurable.
 
 ***
-<a href="/komascript/uni-titlepage/wiki/images/titlepage-KOMAScript-3.png"><img src="/komascript/uni-titlepage/wiki/images/titlepage-KOMAScript-3.png" alt="Abbildung nicht verfügbar" align="left" hspace="10" vspace="10" width="298" border="1"></a>The title style `KOMA-Script` provides the title pages of the KOMA-Script classes. It uses the standard content options `subject`, `title`, `subtitle`, `author`, `date` and in addition the following custom content options:
+<a href="/komascript/uni-titlepage/wiki/images/titlepage-KOMAScript-3.png"><img src="/komascript/uni-titlepage/wiki/images/titlepage-KOMAScript-3.png" alt="Abbildung nicht verfügbar" align="left" hspace="10" vspace="10" width="298" border="1"></a>The title style `KOMAScript` provides the title pages of the KOMA-Script classes. It uses the standard content options `subject`, `title`, `subtitle`, `author`, `date` and in addition the following custom content options:
 
 * `extratitle` - plain title page,
 * `titlehead` - head of the main title page,
